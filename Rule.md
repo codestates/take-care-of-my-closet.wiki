@@ -1,0 +1,31 @@
+Welcome to the ddukddak-meal wiki!
+1.PR 형식
+[Client/server] #count /edit : 수정내용
+
+2.Commit message 
+참고 : https://beomseok95.tistory.com/328
+[type] : 간단한 수정 내용 
+( ex: fix,test, 등등 )
+3.issue 형식
+-아침회의 내용 정리( 각자 할일 등 )
+-회고 
+-이슈난 사항( error code 등 )
+
+4.branch 이름 형식 
+master - dev - feature - 기능 
+참고 : https://hyeran-story.tistory.com/99
+( ex: feature / login )
+
+5.변수이름 
+-Camel-case
+*함수: 동사형 
+
+6.파일&생성자 이름 
+-Pascal-case
+
+7.node & npm 버전 통일 
+-Node v14.17.5
+-NPM v7.21.0
+
+8.lint 
+-beautify
