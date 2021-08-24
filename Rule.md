@@ -4,7 +4,7 @@
 [포지션] #PR number / commit message type : commit message
 ( ex: [Client/server] #count /edit : Readme )
 
-### 2.Commit message[^1 참고 url] 
+### 2.Commit message[^1] 
 [commit message type] : simple commit message  
 ( ex: 1. fix : fix nav bar
       2. test : login server test )
