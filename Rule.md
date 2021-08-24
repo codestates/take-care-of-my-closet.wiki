@@ -25,13 +25,15 @@ branch 이름 / 컴포넌트 이름<br>
 ( ex: feature / login )
 
 ## 변수이름 
-Camel-case<br>
+- Camel-case<br>
 ( ex: 1. clientLogin<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2. serverSignUp )<br>
 *함수 이름: 동사형 
 
 ## 파일&생성자 이름 
-Pascal-case
+- Pascal-case<br>
+( ex: 1. ClientSide<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2. ServerSignOut)
 
 ## node & npm 버전 통일 
 - Node v14.17.5
