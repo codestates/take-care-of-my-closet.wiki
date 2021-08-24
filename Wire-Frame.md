@@ -1,2 +1,1 @@
-![2주 프로젝트 와이어프레임](https://user-images.githubusercontent.com/83861190/130609520-403ea86f-dc43-4440-b24b-05d04e1724ec.jpg)
-![2주 프로젝트 와이어프레임1](https://user-images.githubusercontent.com/62126380/130624621-b27ed366-b4d3-4e78-9d66-53ad75098878.png)
+![2주 프로젝트 와이어프레임1](https://user-images.githubusercontent.com/62126380/130625109-2e7a7c71-2036-4728-94d6-992034659982.png)
