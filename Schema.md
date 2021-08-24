@@ -1,0 +1,1 @@
+![2주 프로젝트 스키마](https://user-images.githubusercontent.com/83861190/130609702-c1e07c1e-589a-4f1d-be8f-44f4f3cfba3c.png)
