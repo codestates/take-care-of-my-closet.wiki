@@ -11,7 +11,7 @@
   - [Wireframe](https://github.com/codestates/take-care-of-my-closet/wiki/Wire-Frame)
   - [UI Design]
   - [Final App View]
-  - [API]
+  - [API](https://github.com/codestates/take-care-of-my-closet/wiki/API)
  
 
 - [기술 레퍼런스]
