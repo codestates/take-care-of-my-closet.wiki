@@ -5,9 +5,9 @@
 ( ex: [Client/server] #count /edit : Readme )
 
 ### 2.Commit message
-[commit message type] : simple commit message[^1]   
+[commit message type] : simple commit message   
 ( ex: 1. fix : fix nav bar
-      2. test : login server test )
+      2. test : login server test )<br>
 참고 : https://beomseok95.tistory.com/328
 
 ### 3.issue 형식
@@ -36,4 +36,3 @@ master - dev - feature - 기능
 -beautify
 
 
-[^1]: https://beomseok95.tistory.com/328
