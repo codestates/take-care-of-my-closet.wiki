@@ -6,7 +6,7 @@
 
 ## Commit message
 [commit message type] : simple commit message   
-( ex: 1. fix : fix nav bar
+( ex: 1. fix : fix nav bar<br>
       2. test : login server test )<br>
 참고 : 1. https://beomseok95.tistory.com/328<br>
       2. https://hyeran-story.tistory.com/99
