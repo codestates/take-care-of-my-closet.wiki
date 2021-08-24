@@ -20,7 +20,7 @@
 branch 이름 / 컴포넌트 이름
 - master
 - dev
-- feature 
+- feature<br>
 ( ex: feature / login )
 
 ## 변수이름 
