@@ -6,6 +6,7 @@
 - 기획
   - [Requirements](https://github.com/codestates/take-care-of-my-closet/wiki/Requirements)
   - [Functional Flow](https://github.com/codestates/take-care-of-my-closet/wiki/Functional-Flow)
+  - [System Architecture](https://github.com/codestates/take-care-of-my-closet/wiki/System-Architecture)
   - [Schema](https://github.com/codestates/take-care-of-my-closet/wiki/Schema)
   - [Prototype]
   - [Wireframe](https://github.com/codestates/take-care-of-my-closet/wiki/Wire-Frame)
