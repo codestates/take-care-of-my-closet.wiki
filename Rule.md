@@ -27,7 +27,7 @@ branch 이름 / 컴포넌트 이름<br>
 ## 변수이름 
 Camel-case<br>
 ( ex: 1. clientLogin<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2. serverSignUp 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2. serverSignUp )<br>
 *함수 이름: 동사형 
 
 ## 파일&생성자 이름 
