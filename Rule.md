@@ -8,17 +8,20 @@
 [commit message type] : simple commit message   
 ( ex: 1. fix : fix nav bar
       2. test : login server test )<br>
-참고 : https://beomseok95.tistory.com/328
+참고 : 1. https://beomseok95.tistory.com/328<br>
+      2. https://hyeran-story.tistory.com/99
 
-## issue 형식
+## issue
 - 아침회의 내용 정리( 각자 할일 등 )
 - 회고 
 - 이슈 사항( error code 등 )
 
-## branch 이름 형식 
-master - dev - feature - 기능 
+## branch 이름 형식
+- master
+- dev
+- feature 
 ( ex: feature / login )
-참고 : https://hyeran-story.tistory.com/99
+참고 : 
 
 
 ## 변수이름 
