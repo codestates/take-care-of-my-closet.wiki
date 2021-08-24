@@ -1,21 +1,21 @@
 # Team Rules
 
-### 1.PR 형식
+### PR 형식
 [포지션] #PR number / commit message type : commit message<br>
 ( ex: [Client/server] #count /edit : Readme )
 
-### 2.Commit message
+### Commit message
 [commit message type] : simple commit message   
 ( ex: 1. fix : fix nav bar
       2. test : login server test )<br>
 참고 : https://beomseok95.tistory.com/328
 
-### 3.issue 형식
+### issue 형식
 - 아침회의 내용 정리( 각자 할일 등 )
 - 회고 
 - 이슈 사항( error code 등 )
 
-### 4.branch 이름 형식 
+### branch 이름 형식 
 master - dev - feature - 기능 
 ( ex: feature / login )
 참고 : https://hyeran-story.tistory.com/99
