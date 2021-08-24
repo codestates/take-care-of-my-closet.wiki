@@ -17,11 +17,10 @@
 - 이슈 사항( error code 등 )
 
 ## branch 이름 형식
-branch 이름 / 컴포넌트 이름
 - master
 - dev
 - feature
-
+branch 이름 / 컴포넌트 이름
 ( ex: feature / login )
 
 
