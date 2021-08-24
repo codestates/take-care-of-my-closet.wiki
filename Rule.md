@@ -9,7 +9,7 @@
 ( ex: 1. fix : fix nav bar<br>
  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. test : login server test )<br>
 참고 : 1. https://beomseok95.tistory.com/328<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. https://hyeran-story.tistory.com/99
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. https://hyeran-story.tistory.com/99
 
 ## issue
 - 아침회의 내용 정리( 각자 할일 등 )
