@@ -1,10 +1,11 @@
 # Team Rules
 
 ### 1.PR 형식
-[Client/server] #count /edit : 수정내용
+[포지션] #PR number / commit message type : commit message
+( ex: [Client/server] #count /edit : Readme )
 
-### 2.Commit message 
-[type] : 간단한 수정 내용 
+### 2.Commit message[^1 참고 url] 
+[commit message type] : simple commit message  
 ( ex: 1. fix : fix nav bar
       2. test : login server test )
 참고 : https://beomseok95.tistory.com/328
@@ -33,3 +34,6 @@ master - dev - feature - 기능
 
 ### 8.lint 
 -beautify
+
+
+[^1]: https://beomseok95.tistory.com/328
