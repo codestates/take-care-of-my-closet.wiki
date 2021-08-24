@@ -26,7 +26,7 @@ branch 이름 / 컴포넌트 이름<br>
 
 ## 변수이름 
 - Camel-case<br>
-*함수: 동사형 
+*함수 이름: 동사형 
 
 ## 파일&생성자 이름 
 - Pascal-case
