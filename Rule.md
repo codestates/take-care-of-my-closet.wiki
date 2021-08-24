@@ -21,7 +21,7 @@
 - dev
 - feature
 
-branch 이름 / 컴포넌트 이름
+branch 이름 / 컴포넌트 이름<br>
 ( ex: feature / login )
 
 
