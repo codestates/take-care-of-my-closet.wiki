@@ -5,7 +5,7 @@
 ( ex: [Client/server] #count /edit : Readme )
 
 ### 2.Commit message
-[commit message type] : simple commit message[^1]:참고 url   
+[commit message type] : simple commit message[참고 url^1]:   
 ( ex: 1. fix : fix nav bar
       2. test : login server test )
 참고 : https://beomseok95.tistory.com/328
