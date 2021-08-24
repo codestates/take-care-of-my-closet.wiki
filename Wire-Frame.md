@@ -3,3 +3,8 @@
 ![2주 프로젝트 와이어프레임3](https://user-images.githubusercontent.com/62126380/130625109-2e7a7c71-2036-4728-94d6-992034659982.png)
 ![2주 프로젝트 와이어프레임4](https://user-images.githubusercontent.com/62126380/130625441-fc8c73e4-9d5c-4219-8886-4d34035f6ac9.png)
 ![2주 프로젝트 와이어프레임5](https://user-images.githubusercontent.com/62126380/130626012-57c807a0-b5eb-4356-a2c8-f2cc9a5222f9.png)
+![2주 프로젝트 와이어프레임6](https://user-images.githubusercontent.com/62126380/130626156-df626911-e4b9-4314-b842-ce2c858045f1.png)
+![2주 프로젝트 와이어프레임7](https://user-images.githubusercontent.com/62126380/130626399-975b7804-d6bf-45c2-b491-df6368cca6e5.png)
+![2주 프로젝트 와이어프레임8](https://user-images.githubusercontent.com/62126380/130626491-a0fdda9a-f913-479e-9cd1-ca48d9c2a968.png)
+![2주 프로젝트 와이어프레임9](https://user-images.githubusercontent.com/62126380/130626598-36e8fdd5-52ca-4aae-8b19-cbc4bc0478c0.png)
+
