@@ -20,7 +20,8 @@
 branch 이름 / 컴포넌트 이름
 - master
 - dev
-- feature<br>
+- feature
+dfddddfff
 ( ex: feature / login )
 
 
