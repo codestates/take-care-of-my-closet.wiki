@@ -1,4 +1,4 @@
-- [홈](https://github.com/codestates/take-care-of-my-closet/wiki)
+- [Home](https://github.com/codestates/take-care-of-my-closet/wiki)
 - Team
   - [Team Rule](https://github.com/codestates/take-care-of-my-closet/wiki/Rule)
   - [Worklog]
