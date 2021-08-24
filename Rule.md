@@ -1,5 +1,4 @@
 # Team Rules
----
 
 ### 1.PR 형식
 [Client/server] #count /edit : 수정내용
