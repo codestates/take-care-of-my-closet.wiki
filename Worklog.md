@@ -9,16 +9,12 @@
     <li><a href=https://github.com/Realroot>Git hub</a> </li> <li>Position: Back End</li>
     <li>Stack: NODE js, EXPRESS, MYSql, Sequelize, React-Native, React-Hooks, React-Navigation, React-Native-Element
     </li>
-    <li><span>Contributions</span></li>
+    <li><span>area of ​​responsibility</span></li>
     <ul>
-      <li>
-        <strong>Basic</strong>
-        <ul>
-          <li>아이디어 기획</li>
-          <li>프로젝트 전체적인 흐름 및 태스크 관리</li>
-          <li>전체적인 앱 디자인 및 figma 작업</li>
-          <li>스플래시 스크린 디자인 및 구현</li>
-      </li>
+      <li>아이디어 기획</li>
+      <li>프로젝트 전체적인 흐름 및 태스크 관리</li>
+      <li>전체적인 앱 디자인 및 figma 작업</li>
+      <li>스플래시 스크린 디자인 및 구현</li>
     </ul>
 </details>
 <br>
@@ -30,17 +26,12 @@
     <li>Stack</li>
     <p>NODE js, EXPRESS, MYSql, Sequelize, React-Native, React-Hooks, React-Navigation, React-Native-Element,
       Firebase-Auth</p>
-    <li><span>Contributions</span></li>
+    <li><span>area of ​​responsibility</span></li>
     <ul>
-      <li>
-        <strong>Basic</strong>
-        <ul>
-          <li>아이디어 기획</li>
-          <li>프로젝트 전체적인 흐름 및 태스크 관리</li>
-          <li>전체적인 앱 디자인 및 figma 작업</li>
-          <li>스플래시 스크린 디자인 및 구현</li>
-      </li>
+      <li>아이디어 기획</li>
+      <li>프로젝트 전체적인 흐름 및 태스크 관리</li>
+      <li>전체적인 앱 디자인 및 figma 작업</li>
+      <li>스플래시 스크린 디자인 및 구현</li>
     </ul>
 </details>
 <br>
-
