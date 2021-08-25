@@ -14,8 +14,7 @@
 ## Communication
 - 의견충돌이 있을때 다수결의 의견을 따른다.(물론 소수의 의견도 최대한 수렴해본다.)
 
-- 회의시간 
-<left>
+- <left>
   <table style="border-collapse: collapse" align="center">
         <tr bgcolor="#B40404" align="center" >
             <p>
