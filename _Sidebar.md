@@ -1,7 +1,7 @@
 - [Home](https://github.com/codestates/take-care-of-my-closet/wiki)
 - Team
   - [Team Rule](https://github.com/codestates/take-care-of-my-closet/wiki/Rule)
-  - [Worklog]
+  - [Worklog](https://github.com/codestates/take-care-of-my-closet/wiki/Worklog)
   
 - 기획
   - [Requirements](https://github.com/codestates/take-care-of-my-closet/wiki/Requirements)
