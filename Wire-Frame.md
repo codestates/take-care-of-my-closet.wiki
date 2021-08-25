@@ -3,7 +3,7 @@
 ![메인페이지(미 로그인 상태)](https://cdn.discordapp.com/attachments/878100646358843416/879977106052902932/unknown.png)
 ![메인페이지 (로그인 상태)](https://cdn.discordapp.com/attachments/878100646358843416/879977316292370432/unknown.png)
 ![게시글 (컨텐츠 창)](https://cdn.discordapp.com/attachments/878100646358843416/879977676968976384/unknown.png)
-![](https://cdn.discordapp.com/attachments/878100646358843416/879977801762111498/unknown.png)
+![게시글 (작성/수정 창)](https://cdn.discordapp.com/attachments/878100646358843416/879977801762111498/unknown.png)
 ![](https://cdn.discordapp.com/attachments/878100646358843416/879977983488700436/unknown.png)
 ![](https://cdn.discordapp.com/attachments/878100646358843416/879978402222841876/unknown.png)
 ![](https://cdn.discordapp.com/attachments/878100646358843416/879978522347728907/unknown.png)
