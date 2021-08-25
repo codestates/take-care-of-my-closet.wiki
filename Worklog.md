@@ -32,8 +32,7 @@
     <li>
       <a href=https://github.com/James940522>Git hub</a> </li> <li>Position: Full-Stack</li>
     <li>Stack</li>
-    <p>NODE js, EXPRESS, MYSql, Sequelize, React-Native, React-Hooks, React-Navigation, React-Native-Element,
-      Firebase-Auth</p>
+    <p>NODE js, EXPRESS, MYSql, Sequelize, React, React-router-dom, React-Hooks, AXIOS</p>
     <li><span>Area of ​​Responsibility</span></li>
     <ul>
       <li>넣어주세요</li>
@@ -43,19 +42,18 @@
     </ul>
 </details>
 <details>
-  <summary>정재민</summary>
+  <summary>위석량</summary>
   <ul>
     <li>
-      <a href=https://github.com/James940522>Git hub</a> </li> <li>Position: Full-Stack</li>
+      <a href=https://github.com/Achates09>Git hub</a> </li> <li>Position: Full-Stack</li>
     <li>Stack</li>
-    <p>NODE js, EXPRESS, MYSql, Sequelize, React-Native, React-Hooks, React-Navigation, React-Native-Element,
-      Firebase-Auth</p>
+    <p>React, React-Hooks, React-router-dom, styled-component, axios</p>
     <li><span>Area of ​​Responsibility</span></li>
     <ul>
-      <li>넣어주세요</li>
-      <li>넣어주세요</li>
-      <li>넣어주세요</li>
-      <li>넣어주세요</li>
+      <li>회원가입 기능 구현</li>
+      <li>로그인 기능 구현</li>
+      <li>마이페이지 구현</li>
+      <li>댓글 기능 구현</li>
     </ul>
 </details>
 <details>
