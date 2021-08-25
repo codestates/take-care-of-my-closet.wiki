@@ -36,7 +36,7 @@
     <li><span>Area of ​​Responsibility</span></li>
     <ul>
       <li>로그인 페이지 구현</li>
-      <li>넣어주세요</li>
+      <li>SPA 구현</li>
       <li>넣어주세요</li>
       <li>넣어주세요</li>
     </ul>
