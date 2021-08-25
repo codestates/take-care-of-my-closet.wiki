@@ -10,10 +10,10 @@
     </li>
     <li><span>Area of ​​Responsibility</span></li>
     <ul>
-      <li>아이디어 기획</li>
-      <li>프로젝트 전체적인 흐름 및 태스크 관리</li>
-      <li>전체적인 앱 디자인 및 figma 작업</li>
-      <li>스플래시 스크린 디자인 및 구현</li>
+      <li>넣어주세요</li>
+      <li>넣어주세요</li>
+      <li>넣어주세요</li>
+      <li>넣어주세요</li>
     </ul>
 </details>
 <details>
@@ -26,10 +26,10 @@
       Firebase-Auth</p>
     <li><span>Area of ​​Responsibility</span></li>
     <ul>
-      <li>아이디어 기획</li>
-      <li>프로젝트 전체적인 흐름 및 태스크 관리</li>
-      <li>전체적인 앱 디자인 및 figma 작업</li>
-      <li>스플래시 스크린 디자인 및 구현</li>
+      <li>넣어주세요</li>
+      <li>넣어주세요</li>
+      <li>넣어주세요</li>
+      <li>넣어주세요</li>
     </ul>
 </details>
 <details>
@@ -42,10 +42,10 @@
       Firebase-Auth</p>
     <li><span>Area of ​​Responsibility</span></li>
     <ul>
-      <li>아이디어 기획</li>
-      <li>프로젝트 전체적인 흐름 및 태스크 관리</li>
-      <li>전체적인 앱 디자인 및 figma 작업</li>
-      <li>스플래시 스크린 디자인 및 구현</li>
+      <li>넣어주세요</li>
+      <li>넣어주세요</li>
+      <li>넣어주세요</li>
+      <li>넣어주세요</li>
     </ul>
 </details>
 <details>
@@ -58,9 +58,9 @@
       Firebase-Auth</p>
     <li><span>Area of ​​Responsibility</span></li>
     <ul>
-      <li>아이디어 기획</li>
-      <li>프로젝트 전체적인 흐름 및 태스크 관리</li>
-      <li>전체적인 앱 디자인 및 figma 작업</li>
-      <li>스플래시 스크린 디자인 및 구현</li>
+      <li>넣어주세요</li>
+      <li>넣어주세요</li>
+      <li>넣어주세요</li>
+      <li>넣어주세요</li>
     </ul>
 </details>
