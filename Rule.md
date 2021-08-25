@@ -15,7 +15,7 @@
 - 의견충돌이 있을때 다수결의 의견을 따른다.(물론 소수의 의견도 최대한 수렴해본다.)
 
 - 회의시간 
-  <table style="border-collapse: collapse" border="1" bordercolor="#ccc" width="600" height="300" align="center">
+  <table style="border-collapse: collapse" border="1" bordercolor="#ccc" align="center">
         <tr bgcolor="#B40404" align="center" >
             <p>
                 <td colspan="3" span style="color:white; font-size:20px">회의시간</td>
