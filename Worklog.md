@@ -45,7 +45,7 @@
   <summary>위석량</summary>
   <ul>
     <li>
-      <a href=https://github.com/Achates09>Git hub</a> </li> <li>Position: Full-Stack</li>
+      <a href=https://github.com/Achates09>Git hub</a> </li> <li>Position: Front-End</li>
     <li>Stack</li>
     <p>React, React-Hooks, React-router-dom, styled-component, axios</p>
     <li><span>Area of ​​Responsibility</span></li>
