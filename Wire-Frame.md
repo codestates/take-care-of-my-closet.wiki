@@ -1,6 +1,6 @@
 ![로그인](https://cdn.discordapp.com/attachments/878100646358843416/879976794328039424/unknown.png)
 ![미로그인](https://cdn.discordapp.com/attachments/878100646358843416/879976946056978512/unknown.png)
-![](https://cdn.discordapp.com/attachments/878100646358843416/879977106052902932/unknown.png)
+![메인페이지(미 로그인 상태)](https://cdn.discordapp.com/attachments/878100646358843416/879977106052902932/unknown.png)
 ![](https://cdn.discordapp.com/attachments/878100646358843416/879977316292370432/unknown.png)
 ![](https://cdn.discordapp.com/attachments/878100646358843416/879977676968976384/unknown.png)
 ![](https://cdn.discordapp.com/attachments/878100646358843416/879977801762111498/unknown.png)
