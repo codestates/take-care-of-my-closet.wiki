@@ -18,7 +18,12 @@
       <li>mysql-sequelize-cli 구성</li>
       <li>로그인 기능</li>
       <li>회원가입 기능</li>
-      <li>로그아웃 기능</li>
+      <li>로그아웃 기능</li> 
+      <li>게시판 작성 기능</li>
+      <li>게시판 삭제 기능</li>
+      <li>게시판 수정 기능</li>
+      <li>댓글 작성 기능</li>
+      <li>댓글 삭제 기능</li>
     </ul>
 </details>
 <details>
