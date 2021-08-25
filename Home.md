@@ -1,6 +1,6 @@
 # 프로젝트 소개
 ## LOGO
-![IMG_4E6CBE654A8B-1](https://user-images.githubusercontent.com/62126380/130648156-98c1e611-b610-4e5f-92cf-06304f173014.jpeg)
+![IMG_4E6CBE654A8B-1](https://user-images.githubusercontent.com/62126380/130728121-c0a17767-0992-4402-9bd5-a11c5273de28.jpeg)
 
 ## About
 
