@@ -6,14 +6,19 @@
   <summary>이윤근</summary>
   <ul>
     <li><a href=https://github.com/Realroot>Git hub</a> </li> <li>Position: Back End</li>
-    <li>Stack: NODE js, EXPRESS, MYSql, Sequelize, React-Native, React-Hooks, React-Navigation, React-Native-Element
-    </li>
+    <li>Stack: NODE js, EXPRESS, MYSql, Sequelize.react</li>
     <li><span>Area of ​​Responsibility</span></li>
     <ul>
-      <li>넣어주세요</li>
-      <li>넣어주세요</li>
-      <li>넣어주세요</li>
-      <li>넣어주세요</li>
+      <li>유저 컨드롤러</li>
+      <li>포스트 컨트롤러</li>
+      <li>댓글 컨트롤러</li>
+      <li>config</li>
+      <li>oauth</li>
+      <li>token</li>
+      <li>mysql-sequelize-cli 구성</li>
+      <li>로그인 기능</li>
+      <li>회원가입 기능</li>
+      <li>로그아웃 기능</li>
     </ul>
 </details>
 <details>
