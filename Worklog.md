@@ -2,7 +2,6 @@
 팀원들이 맡은 영역과, 간단한 팀원 소개를 합니다
 <br>
 <br>
-<br>
 <details>
   <summary>이윤근</summary>
   <ul>
