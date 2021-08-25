@@ -12,7 +12,6 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. https://hyeran-story.tistory.com/99
 
 ## Communication
-- 의견충돌이 있을때 다수결의 의견을 따른다.(물론 소수의 의견도 최대한 수렴해본다.)
 <left>
   <table style="border-collapse: collapse" align="center">
         <tr bgcolor="#B40404" align="center" >
@@ -40,6 +39,7 @@
         </tr>
     </table>
 </left>
+- 의견충돌이 있을때 다수결의 의견을 따른다.(물론 소수의 의견도 최대한 수렴해본다.)
   - 1st: 09:00 ~ 10:00
   - 중간점검: 17:30~18:00
   - 2nd: 22:00 ~ 23:00 <br>(유동적으로 변경 될 수 있음)
