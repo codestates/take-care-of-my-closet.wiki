@@ -15,6 +15,31 @@
 - 의견충돌이 있을때 다수결의 의견을 따른다.(물론 소수의 의견도 최대한 수렴해본다.)
 
 - 회의시간 
+  <table style="border-collapse: collapse" border="1" bordercolor="#ccc" width="600" height="300" align="center">
+        <tr bgcolor="#B40404" align="center" >
+            <p>
+                <td colspan="3" span style="color:white; font-size:20px">회의시간</td>
+            </p>
+        </tr>
+        <tr align="center" span style="font-size:18px">
+            <td>회의</td>
+            <td>time</td>
+            <td>쉬는시간</td>
+        </tr>
+        <tr align="center" span style="font-size:18px" >
+            <td>1st</td>
+            <td>AM 09 : 00 ~ 10 : 00</td>
+            <td rowspan="3" align="center">50분 마다 10분씩</td>
+        </tr>
+        <tr align="center" span style="font-size:18px">
+            <td>Interim check</td>
+            <td>PM 17 : 30 ~ 18 : 00 </td>
+        </tr>
+        <tr align="center" span style="font-size:18px">
+            <td>2nd</td>
+            <td>PM 22 : 00 ~ 23 : 00</td>
+        </tr>
+    </table>
   - 1st: 09:00 ~ 10:00
   - 중간점검: 17:30~18:00
   - 2nd: 22:00 ~ 23:00 <br>(유동적으로 변경 될 수 있음)
