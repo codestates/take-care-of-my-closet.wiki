@@ -6,7 +6,7 @@
 <details>
   <summary>이윤근</summary>
   <ul>
-    <li><a href=https://github.com/Realroot> </a> </li> <li>Position: Back End</li>
+    <li><a href=https://github.com/Realroot>Git hub</a> </li> <li>Position: Back End</li>
     <li>Stack: NODE js, EXPRESS, MYSql, Sequelize, React-Native, React-Hooks, React-Navigation, React-Native-Element
     </li>
     <li><span>Contributions</span></li>
@@ -26,7 +26,7 @@
   <summary>정재민</summary>
   <ul>
     <li>
-      <a href=https://github.com/James940522> </a> </li> <li>Position: Full-Stack</li>
+      <a href=https://github.com/James940522>Git hub</a> </li> <li>Position: Full-Stack</li>
     <li>Stack</li>
     <p>NODE js, EXPRESS, MYSql, Sequelize, React-Native, React-Hooks, React-Navigation, React-Native-Element,
       Firebase-Auth</p>
