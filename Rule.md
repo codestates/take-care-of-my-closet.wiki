@@ -13,7 +13,7 @@
 
 ## Communication
 <left>
-  <table style="border-collapse: collapse" align="center">
+  <table style="border-collapse: collapse">
         <tr bgcolor="#B40404" align="center" >
             <p>
                 <td colspan="3" span style="color:white; font-size:20px">회의시간</td>
