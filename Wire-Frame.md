@@ -1,6 +1,6 @@
 ![로그인](https://cdn.discordapp.com/attachments/878100646358843416/879976794328039424/unknown.png)
 ![미로그인](https://cdn.discordapp.com/attachments/878100646358843416/879976946056978512/unknown.png)
-![메인페이지(미 로그인 상태)](https://user-images.githubusercontent.com/62126380/130740957-5c470b89-29d8-4b65-9476-6524e64f2986.png)
+![메인페이지(미 로그인 상태)](https://user-images.githubusercontent.com/62126380/130797606-0d45e8c1-04df-432b-84f9-36d22e13c191.png)
 ![메인페이지 (로그인 상태)](https://user-images.githubusercontent.com/62126380/130741049-196e6a91-47e2-443e-84f9-c5fb8faef131.png)
 ![게시글 (컨텐츠 창)](https://user-images.githubusercontent.com/62126380/130741173-34b26a14-c7d3-45d1-a927-66fc922a58da.png)
 ![게시글 (작성/수정 창)](https://user-images.githubusercontent.com/62126380/130741439-e8dae270-6718-4c7e-87cd-246fb9ba617c.png)
