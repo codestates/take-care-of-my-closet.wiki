@@ -5,5 +5,5 @@
 ![게시글 (컨텐츠 창)](https://user-images.githubusercontent.com/62126380/130797931-b7c8b556-bc21-4770-a3b1-8d75965a642c.png)
 ![게시글 (작성/수정 창)](https://user-images.githubusercontent.com/62126380/130798077-baf117d8-b0f5-4c90-b91c-46e702e25cbb.png)
 ![내가 쓴 글 창](https://user-images.githubusercontent.com/62126380/130798292-75ad0a6f-fddf-4ba6-8174-9b669ac42829.png)
-![마이페이지 창](https://cdn.discordapp.com/attachments/878100646358843416/879978402222841876/unknown.png)
+![마이페이지 창](https://user-images.githubusercontent.com/62126380/130798467-837ff0ee-2e95-48c4-a8b9-302bc6570259.png)
 ![비밀번호 확인 모달창](https://cdn.discordapp.com/attachments/878100646358843416/879978522347728907/unknown.png)
