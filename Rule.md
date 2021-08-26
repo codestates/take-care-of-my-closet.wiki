@@ -1,8 +1,8 @@
 # Team Rules
 
 ## PR 형식
-[포지션] #PR number / commit message type : commit message<br>
-( ex: [Client/server] #count /edit : Readme )
+[포지션] #PR number / commit message type: commit message<br>
+( ex: [Client/server] #count / edit: Readme )
 
 ## Commit message
 [commit message type] : simple commit message   
