@@ -37,8 +37,10 @@
     <ul>
       <li>로그인 페이지 구현</li>
       <li>SPA 구현</li>
-      <li>넣어주세요</li>
-      <li>넣어주세요</li>
+      <li>상태 끌어올리기</li>
+      <li></li>
+      <li></li>
+      <li></li>
     </ul>
 </details>
 <details>
