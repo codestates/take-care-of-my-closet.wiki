@@ -25,7 +25,7 @@
  
 
 ![스크린샷, 2021-08-27 10-45-32](https://user-images.githubusercontent.com/37360225/131058723-233393cd-dd6e-415f-88cc-700b345eab17.png)
-![스크린샷, 2021-08-27 10-45-37](https://user-images.githubusercontent.com/37360225/131058725-b7bcabc6-6bc5-408f-bf1b-5b4dcdde7c08.png)
+![스크린샷, 2021-08-27 10-51-17](https://user-images.githubusercontent.com/37360225/131058916-da62d6cf-e665-4bec-9400-6a3912c01e42.png)
 
 
 
