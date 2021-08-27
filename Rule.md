@@ -21,7 +21,7 @@
   - update : 버전 업데이트 
   - move : 코드나 파일 이동
   - modify : 수정
-  - correct : 문법 오류, 타입 변경, 오타 등
+  - correct : 문법 오류, 타입 변경, 오타 등<br>
 ( ex: 1. fix : fix nav bar<br>
  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. test : login server test )<br>
 참고 : 1. https://beomseok95.tistory.com/328<br>
