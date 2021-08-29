@@ -53,6 +53,7 @@ _하기 내용은 본 프로젝트의 최소 기능으로써 Demo Day 까지는 
 - hashTag
 - 이미지 스타일별 카테고리 분류
 - 검색 기능
+- 댓글 수정 기능
 
 ## Nightmare requirements
 ### Features
