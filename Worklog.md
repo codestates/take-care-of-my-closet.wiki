@@ -32,7 +32,7 @@
     <li>
       <a href=https://github.com/James940522>Git hub</a> </li> <li>Position: Full-Stack</li>
     <li>Stack</li>
-    <p>NODE js, EXPRESS, MYSql, Sequelize, React, React-router-dom, React-Hooks, AXIOS</p>
+    <p>NODE js, EXPRESS, MYSql, Sequelize, Jwt, React, React-router-dom, React-Hooks, AXIOS</p>
     <li><span>Area of ​​Responsibility</span></li>
     <h3>Client</h3>
     <ul>
