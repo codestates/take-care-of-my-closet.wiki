@@ -9,21 +9,11 @@
     <li>Stack: NODE js, EXPRESS, MYSql, Sequelize.react</li>
     <li><span>Area of ​​Responsibility</span></li>
     <ul>
-      <li>유저 컨드롤러</li>
-      <li>포스트 컨트롤러</li>
-      <li>댓글 컨트롤러</li>
-      <li>config</li>
-      <li>oauth</li>
-      <li>token</li>
-      <li>mysql-sequelize-cli 구성</li>
-      <li>로그인 기능</li>
-      <li>회원가입 기능</li>
-      <li>로그아웃 기능</li> 
-      <li>게시판 작성 기능</li>
-      <li>게시판 삭제 기능</li>
-      <li>게시판 수정 기능</li>
-      <li>댓글 작성 기능</li>
-      <li>댓글 삭제 기능</li>
+      <li>DB 기초 데이터 삽입</li>
+      <li>sequelize 관계 설정</li>
+      <li>유저 컨트롤러(로그인(token), 중복검사(아이디 닉네임), 유저정보수정)</li>
+      <li>게시물 컨트롤러(게시글 삭제,게시글 수정 ,좋아요,싫어요,게시글삭제 )</li>
+      <li></li>
     </ul>
 </details>
 <details>
