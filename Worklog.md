@@ -34,7 +34,7 @@
     <li>Stack</li>
     <p>NODE js, EXPRESS, MYSql, Sequelize, React, React-router-dom, React-Hooks, AXIOS</p>
     <li><span>Area of ​​Responsibility</span></li>
-    <ul>
+    <ul>Client
       <li>로그인 페이지 구현</li>
       <li>SPA 구현</li>
       <li>상태 끌어올리기</li>
