@@ -2,7 +2,7 @@
 ![메인페이지(미 로그인 상태)](https://user-images.githubusercontent.com/62126380/131243156-9945005b-2fa0-4c04-9ec0-1886f093190f.png)
 ![메인페이지 (로그인 상태)](https://user-images.githubusercontent.com/62126380/131243239-b6c8845d-465b-431f-9ca3-9c65b4b7cf84.png)
 ![게시글 (컨텐츠 창)](https://user-images.githubusercontent.com/62126380/131243415-9d489879-dce7-4a3a-8324-47aa7885386b.png)
-![게시글 (작성/수정 창)](https://user-images.githubusercontent.com/62126380/131243463-b7f50126-2b10-4545-8f96-ec747b4d7dcc.png)
+![게시글 (작성/수정 창)](https://user-images.githubusercontent.com/62126380/131243569-885291c2-60e8-4759-bad0-bb1cca6c3ce6.png)
 ![내가 쓴 글 창](https://user-images.githubusercontent.com/62126380/130798292-75ad0a6f-fddf-4ba6-8174-9b669ac42829.png)
 ![마이페이지 창](https://user-images.githubusercontent.com/62126380/130798467-837ff0ee-2e95-48c4-a8b9-302bc6570259.png)
 ![비밀번호 확인 모달창](https://user-images.githubusercontent.com/62126380/130798595-23e6678f-1f4f-4d4f-9f92-21551d550a2d.png)
