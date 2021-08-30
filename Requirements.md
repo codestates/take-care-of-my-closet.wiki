@@ -55,6 +55,9 @@ _하기 내용은 본 프로젝트의 최소 기능으로써 Demo Day 까지는 
 - 검색 기능
 - 댓글 수정 기능
 
+#### alert 기능 대체
+- alert -> modal로 대체
+
 ## Nightmare requirements
 ### Features
 #### 컨텐츠 관련
