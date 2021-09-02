@@ -1,32 +1,34 @@
-
-![스크린샷, 2021-08-27 10-43-33](https://user-images.githubusercontent.com/37360225/131058524-5676ff20-9ac9-4d41-85cf-91485288ad09.png)
-![스크린샷, 2021-08-27 10-43-39](https://user-images.githubusercontent.com/37360225/131058533-fd22c12d-d585-4fa5-9a76-114e8dcd2ee5.png)
-
-
-![스크린샷, 2021-08-27 10-43-46](https://user-images.githubusercontent.com/37360225/131058567-89d7d815-714b-47c9-9b71-0eb2b0928b37.png)
-![스크린샷, 2021-08-27 10-43-59](https://user-images.githubusercontent.com/37360225/131058574-077567dc-152d-4653-ae3c-2e1bedd27a55.png)
-
-![스크린샷, 2021-08-27 10-44-06](https://user-images.githubusercontent.com/37360225/131058595-7143b865-009a-439b-9a6c-d55bdb1b99c1.png)
-![스크린샷, 2021-08-27 10-44-10](https://user-images.githubusercontent.com/37360225/131058600-ed491cc5-3a8a-406a-912b-37f8397e5987.png)
-
-![스크린샷, 2021-08-27 10-44-18](https://user-images.githubusercontent.com/37360225/131058616-e3b06509-f690-42dd-9ae0-5b5f0d5d4f5d.png)
-![스크린샷, 2021-08-27 10-44-24](https://user-images.githubusercontent.com/37360225/131058621-7622e2ba-eaa4-4fe3-b956-2b0d013d7b58.png)
-
-
-![스크린샷, 2021-08-27 10-44-30](https://user-images.githubusercontent.com/37360225/131058646-88fd23c3-dd05-43e6-87b5-000809de5f62.png)
-![스크린샷, 2021-08-27 10-44-35](https://user-images.githubusercontent.com/37360225/131058662-7723f6ec-00e2-47c4-abbd-5068125ed18d.png)
-
-![스크린샷, 2021-08-27 10-44-53](https://user-images.githubusercontent.com/37360225/131058677-7a5ac91b-96b7-423a-8cf3-e2855b410087.png)
-![스크린샷, 2021-08-27 10-45-11](https://user-images.githubusercontent.com/37360225/131058682-10b086d3-a204-4c42-ae9b-b893caa9ede8.png)
-
-
-![스크린샷, 2021-08-27 10-45-19](https://user-images.githubusercontent.com/37360225/131058704-66c1f204-942f-4c9b-9698-f4e284845a60.png)
-![스크린샷, 2021-08-27 10-45-25](https://user-images.githubusercontent.com/37360225/131058709-288fe715-c932-490a-92c4-3b8e893ae3f7.png)
- 
-
-![스크린샷, 2021-08-27 10-45-32](https://user-images.githubusercontent.com/37360225/131058723-233393cd-dd6e-415f-88cc-700b345eab17.png)
-![스크린샷, 2021-08-27 10-51-17](https://user-images.githubusercontent.com/37360225/131058916-da62d6cf-e665-4bec-9400-6a3912c01e42.png)
-
-
-
-
+![스크린샷, 2021-09-02 17-58-10](https://user-images.githubusercontent.com/37360225/131816159-730a2f2b-d1fc-4b7c-afa2-623c18d0c310.png)
+![스크린샷, 2021-09-02 17-58-25](https://user-images.githubusercontent.com/37360225/131816165-11624cb2-f5d2-43a1-bde8-5925d32c92d5.png)
+![스크린샷, 2021-09-02 17-58-52](https://user-images.githubusercontent.com/37360225/131816169-3077822f-3691-4482-b35c-666d16b90f8d.png)
+![스크린샷, 2021-09-02 17-58-59](https://user-images.githubusercontent.com/37360225/131816172-de558502-864f-4d98-864c-ecd66f652ff5.png)
+![스크린샷, 2021-09-02 17-59-14](https://user-images.githubusercontent.com/37360225/131816176-1426017e-65ca-4a41-98b7-0ff621191ffe.png)
+![스크린샷, 2021-09-02 17-59-21](https://user-images.githubusercontent.com/37360225/131816177-a1489eb8-c774-469c-a923-34f8c42185b3.png)
+![스크린샷, 2021-09-02 17-59-29](https://user-images.githubusercontent.com/37360225/131816179-a568874e-c4ee-4587-a80a-a9242757b7eb.png)
+![스크린샷, 2021-09-02 17-59-47](https://user-images.githubusercontent.com/37360225/131816182-8896d7a4-453c-4d2d-9f7d-e794f7f7d029.png)
+![스크린샷, 2021-09-02 17-59-55](https://user-images.githubusercontent.com/37360225/131816189-87285843-09cc-41ce-9acc-16667cd363f0.png)
+![스크린샷, 2021-09-02 18-00-02](https://user-images.githubusercontent.com/37360225/131816191-0d6f7889-6593-4634-9222-f0122d64bfa1.png)
+![스크린샷, 2021-09-02 18-00-09](https://user-images.githubusercontent.com/37360225/131816193-83e63d5c-9b9d-4c97-9c83-0c104edbd934.png)
+![스크린샷, 2021-09-02 18-00-15](https://user-images.githubusercontent.com/37360225/131816198-7c0ee78d-a157-402c-bd9b-3e76406db23d.png)
+![스크린샷, 2021-09-02 18-00-22](https://user-images.githubusercontent.com/37360225/131816202-624f0de7-cfee-4b5b-b50f-4190dde28af6.png)
+![스크린샷, 2021-09-02 18-00-30](https://user-images.githubusercontent.com/37360225/131816205-3b062877-140d-4242-be20-9e0d4d1ee063.png)
+![스크린샷, 2021-09-02 18-00-36](https://user-images.githubusercontent.com/37360225/131816209-c7b1f235-1646-495d-a8cd-3d2db937cad3.png)
+![스크린샷, 2021-09-02 18-00-43](https://user-images.githubusercontent.com/37360225/131816212-94eadf34-5dae-4ed9-8984-525aacb8d43d.png)
+![스크린샷, 2021-09-02 18-00-50](https://user-images.githubusercontent.com/37360225/131816214-5f06269b-db54-47e6-8554-cedbea8096f8.png)
+![스크린샷, 2021-09-02 18-00-58](https://user-images.githubusercontent.com/37360225/131816216-d2c54004-1b1a-4755-80ad-f10a2d93784e.png)
+![스크린샷, 2021-09-02 18-01-05](https://user-images.githubusercontent.com/37360225/131816220-ba9c0eff-e8ae-4130-9a94-edaa408ada6e.png)
+![스크린샷, 2021-09-02 18-02-11](https://user-images.githubusercontent.com/37360225/131816222-c426240c-23b4-46fb-9889-1664c9f6cf01.png)
+![스크린샷, 2021-09-02 18-02-21](https://user-images.githubusercontent.com/37360225/131816223-29211baa-342c-4521-9229-489b6979c2ec.png)
+![스크린샷, 2021-09-02 18-02-27](https://user-images.githubusercontent.com/37360225/131816228-3f6c0d2e-8ab7-4e9b-9cce-7f084ce4e435.png)
+![스크린샷, 2021-09-02 18-02-35](https://user-images.githubusercontent.com/37360225/131816232-dc701070-b06f-46d8-9c30-fa2044e68c34.png)
+![스크린샷, 2021-09-02 18-02-42](https://user-images.githubusercontent.com/37360225/131816234-76b6b796-ed3a-4d26-9633-0736b2b1b070.png)
+![스크린샷, 2021-09-02 18-02-50](https://user-images.githubusercontent.com/37360225/131816235-63f67e59-d475-405e-86fe-6d219b7cacec.png)
+![스크린샷, 2021-09-02 18-02-58](https://user-images.githubusercontent.com/37360225/131816236-33945524-36a7-44df-a154-8e39af8547ce.png)
+![스크린샷, 2021-09-02 18-03-13](https://user-images.githubusercontent.com/37360225/131816238-ab818a69-0e7a-4a69-b9eb-7ff051d46b84.png)
+![스크린샷, 2021-09-02 18-03-20](https://user-images.githubusercontent.com/37360225/131816240-103b07b1-fc7d-4376-b224-14a2c13a0947.png)
+![스크린샷, 2021-09-02 18-03-26](https://user-images.githubusercontent.com/37360225/131816241-bd93915e-6b64-42bb-b91c-aeb3e1c282d5.png)
+![스크린샷, 2021-09-02 18-03-31](https://user-images.githubusercontent.com/37360225/131816243-cc2fe8f9-7854-4e2b-9792-1997124f3499.png)
+![스크린샷, 2021-09-02 18-03-37](https://user-images.githubusercontent.com/37360225/131816244-c214dea8-b8cf-4863-b4ff-a372584422ec.png)
+![스크린샷, 2021-09-02 18-03-43](https://user-images.githubusercontent.com/37360225/131816248-9e67ebc3-6856-4779-8ea0-9671a97ce12c.png)
+![스크린샷, 2021-09-02 18-03-53](https://user-images.githubusercontent.com/37360225/131816251-3a05d83f-8aef-49fd-ae87-b5296fe80855.png)
+![스크린샷, 2021-09-02 18-03-59](https://user-images.githubusercontent.com/37360225/131816253-6545c367-c757-4f50-8c43-f83f996271e4.png)
