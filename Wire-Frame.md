@@ -5,4 +5,3 @@
 ![게시글 (작성/수정 창)](https://user-images.githubusercontent.com/62126380/131243569-885291c2-60e8-4759-bad0-bb1cca6c3ce6.png)
 ![내가 쓴 글 창](https://user-images.githubusercontent.com/62126380/131243607-94b8df2f-3876-4f61-8b26-9220d75dc365.png)
 ![마이페이지 창](https://user-images.githubusercontent.com/62126380/131243636-e1d9dab2-55b4-44f8-a51a-1a7d698400ab.png)
-![비밀번호 확인 모달창](https://user-images.githubusercontent.com/62126380/131243657-bd751f6d-3c2f-4bf3-b099-b81860216481.png)
