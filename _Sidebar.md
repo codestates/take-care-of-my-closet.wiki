@@ -10,7 +10,6 @@
   - [Schema](https://github.com/codestates/take-care-of-my-closet/wiki/Schema)
   - [Wireframe](https://github.com/codestates/take-care-of-my-closet/wiki/Wire-Frame)
   - [UI Design]
-  - [Final App View]
   - [API](https://github.com/codestates/take-care-of-my-closet/wiki/API)
  
 
