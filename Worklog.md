@@ -6,7 +6,7 @@
   <summary>이윤근</summary>
   <ul>
     <li><a href=https://github.com/Realroot>Git hub</a> </li> <li>Position: Back End</li>
-    <li>Stack: NODE js, EXPRESS, MYSql, Sequelize.react</li>
+    <li>Stack: NODE.js, EXPRESS,EXPRESS-CORS, MYSql, Sequelize.multer,aws-sdk,jsonwebtoken</li>
     <li><span>Area of ​​Responsibility</span></li>
     <ul>
       <li>DB 기초 데이터 삽입</li>
