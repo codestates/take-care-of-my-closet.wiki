@@ -58,18 +58,21 @@
     </ul>
 </details>
 <details>
-  <summary>정재민</summary>
+  <summary>강주현</summary>
   <ul>
     <li>
-      <a href=https://github.com/James940522>Git hub</a> </li> <li>Position: Full-Stack</li>
+      <a href=https://github.com/jjub0217>Git hub</a> </li> <li>Position: Front-End</li>
     <li>Stack</li>
-    <p>NODE js, EXPRESS, MYSql, Sequelize, React-Native, React-Hooks, React-Navigation, React-Native-Element,
+    <p>HTML, CSS, SASS, Styled-Component, NODE.js, React-Hooks, React-router-dom, axios
       Firebase-Auth</p>
     <li><span>Area of ​​Responsibility</span></li>
     <ul>
-      <li>넣어주세요</li>
-      <li>넣어주세요</li>
-      <li>넣어주세요</li>
-      <li>넣어주세요</li>
+      <li>로그인 창 구현</li>
+      <li>회원가입 창 구현</li>
+      <li>헤더 구현</li>
+      <li>메인 페이지 창 구현</li>
+      <li>게시글 창 구현</li>
+<li>게시글 창 구현</li>
+<li>게시글 창 구현</li>
     </ul>
 </details>
