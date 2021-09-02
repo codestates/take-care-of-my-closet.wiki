@@ -45,13 +45,16 @@
     <li>
       <a href=https://github.com/Achates09>Git hub</a> </li> <li>Position: Front-End</li>
     <li>Stack</li>
-    <p>React, React-Hooks, React-router-dom, styled-component, axios</p>
+    <p>React, React-Hooks, React-router-dom, axios</p>
     <li><span>Area of ​​Responsibility</span></li>
     <ul>
       <li>회원가입 기능 구현</li>
-      <li>로그인 기능 구현</li>
-      <li>마이페이지 구현</li>
-      <li>댓글 기능 구현</li>
+      <li>유효성 검사 기능 구현</li>
+      <li>서버에서 게시글 불러오기 요청</li>
+      <li>게시글 상세페이지 구현</li>
+      <li>게시글 좋아요, 싫어요 기능 구현</li>
+      <li>댓글 등록, 삭제 기능 구현</li>
+      <li>이미지 업로드 기능 구현</li>
     </ul>
 </details>
 <details>
