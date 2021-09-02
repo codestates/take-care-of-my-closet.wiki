@@ -1,1 +1,1 @@
-![2주 프로젝트 기능 플로우](https://user-images.githubusercontent.com/83861190/130609620-b3407580-75a1-48bd-b336-3c1d19fdade7.jpg)
+![Uploading 스크린샷, 2021-09-02 16-04-03.png…]()
