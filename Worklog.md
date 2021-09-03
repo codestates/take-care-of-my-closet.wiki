@@ -28,7 +28,7 @@
     <ul>
       <li>Single Page Aplication (각 컴포넌트 path설정, 조건부 navigation bar 렌더링)</li>
       <li>로그인 페이지 구현(로그인 정보 서버 전달, 토큰을 이용한 유저 정보요청)</li>
-      <li>에러 핸들링</li>
+      <li>컴포넌트 에러 핸들링</li>
     </ul>
     <h3>Server</h3>
     <ul>
@@ -38,7 +38,7 @@
       <li>게시물 컨트롤러(상세 컨텐츠[게시글, 댓글, 좋아요&싫어요 갯수], 전체 게시글 & 내가 쓴 게시글 list)</li>
       <li>댓글 컨트롤러(댓글 생성, 댓글 삭제)</li>
       <li>aws 자동화 배포 (https)</li>
-      <li>더미 데이터, 기초 데이터 설정</li>
+      <li>더미 데이터 설정</li>
     </ul>
 </details>
 <details>
