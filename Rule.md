@@ -89,6 +89,22 @@ branch 이름 / 컴포넌트 이름<br>
 ## lint- 
 - beautify
 
-## directory
+## directory 구조
+
+/
+├── /hidden_track 
+│   ├── client  
+│   ├── README.md   
+│   ├── /public                        # create-react-app이 만들어낸 파일로 yarn/npm start로 실행 시에 쓰입니다
+│   └── /src                           # React 컴포넌트가 들어가는 폴더
+│        ├── static                    # dummyData가 들어가는 폴더      
+│        │    └── dummyData.js    
+│        ├── App.css
+│        ├── App.js                    # Twittler App이 작성되어 있습니다.
+│        ├── index.js
+├  package.json
+└ .gitignore  
+│   ├── server
+
 
   
