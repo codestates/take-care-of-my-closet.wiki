@@ -9,7 +9,6 @@
   - [System Architecture](https://github.com/codestates/take-care-of-my-closet/wiki/System-Architecture)
   - [Schema](https://github.com/codestates/take-care-of-my-closet/wiki/Schema)
   - [Wireframe](https://github.com/codestates/take-care-of-my-closet/wiki/Wire-Frame)
-  - [UI Design]
   - [API](https://github.com/codestates/take-care-of-my-closet/wiki/API)
  
 
